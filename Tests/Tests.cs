@@ -10,6 +10,7 @@ public class Tests
     [InlineData(typeof(Day2))]
     [InlineData(typeof(Day3))]
     [InlineData(typeof(Day4))]
+    [InlineData(typeof(Day5))]
     public void Test(Type puzzleType)
     {
         var puzzle = (IPuzzle)Activator.CreateInstance(puzzleType)!;

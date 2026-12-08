@@ -2,6 +2,9 @@
 
 namespace Library;
 
+/// <summary>
+/// https://adventofcode.com/2026/day/2
+/// </summary>
 public class Day2 : IPuzzle
 {
     private readonly static char[] waypoints = ['r', 'o', 'y', 'g', 'b', 'v'];

@@ -2,6 +2,9 @@
 
 namespace Library;
 
+/// <summary>
+/// https://adventofcode.com/2026/day/1
+/// </summary>
 public class Day1 : IPuzzle
 {
     public Solution Solve(string inputPath)
