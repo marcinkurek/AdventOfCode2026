@@ -40,8 +40,8 @@ public class Day3 : IPuzzle
 
                         var points = new[]
                         {
-                            input[topLeftX + rotation         ][topLeftY                    ], // Top left
-                            input[topLeftX + length           ][topLeftY + rotation         ], // Top right
+                            input[topLeftX          + rotation][topLeftY                    ], // Top left
+                            input[topLeftX + length           ][topLeftY          + rotation], // Top right
                             input[topLeftX + length - rotation][topLeftY + length           ], // Bottom right
                             input[topLeftX                    ][topLeftY + length - rotation], // Bottom left
                         };
