@@ -1,8 +1,8 @@
 Place test data in:
 
 - \<class-name\>\
-	- expected-part-1.txt
-	- expected-part-2.txt
+	- expected-part1.txt
+	- expected-part2.txt
 	- input.txt
 
 For each of these files, make sure:
